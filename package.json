@@ -1,0 +1,19 @@
+{
+  "name": "my-virtual-sessions",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "cypress:open": "cypress open",
+    "run:one": "cypress run --browser chrome --spec cypress/e2e/virtual_sessions.cy.js",
+    "run:50": "node tools/multi-run.js 50",
+    "run:175": "node tools/multi-run.js 175"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "cross-env": "^10.0.0",
+    "cypress": "^15.1.0"
+  }
+}
